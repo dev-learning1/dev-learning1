@@ -1,16 +1,17 @@
-![header](https://capsule-render.vercel.app/api?type=rect&color=timeGradient&height=120&section=header&text=Heejeong's%20Work&fontSize=50&animation=twinkling)
+### 🤖 About Me
 
-### 🐱 About Me
+안녕하세요! **ROS 2 기반 Physical AI 개발자** 도희정입니다.<br>
+센서·모델 출력이 실제 로봇 동작으로 이어지는지, 오차를 측정하며 끝까지 확인합니다.
 
-안녕하세요! "학습하는 개발자" 도희정입니다.<br>
-* 이메일 - [![Gmail Badge](https://img.shields.io/badge/Email-d14836?style=flat-square&logo=Gmail&logoColor=white&link=mailto:devlearning98@gmail.com)](mailto:devlearning98@gmail.com)  
+[![Gmail Badge](https://img.shields.io/badge/Email-d14836?style=flat-square&logo=Gmail&logoColor=white)](mailto:devlearning98@gmail.com)
 
-### 🛠️ Stacks
+### 🛠️ Skills
 
-<img src="https://img.shields.io/badge/HTML-E34F26?logo=HTML5&logoColor=white"> <img src="https://img.shields.io/badge/CSS-1572B6?logo=CSS3"> ![react](https://img.shields.io/badge/react-%230769AD.svg?style=flat-square&logo=react&logoColor=white) <img src="https://img.shields.io/badge/TypeScript-F7DF1E?style=flat-square&logo=TypeScript&logoColor=black"/> <img src="https://img.shields.io/badge/Spring-6DB33F?logo=Spring&logoColor=white"> <img src="https://img.shields.io/badge/JAVA-6699CB?style=flat-square&logo=Java&logoColor=white"/><br>
- <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=MySQL&logoColor=white"/> <img src="https://img.shields.io/badge/Oracle-F80000?logo=Oracle&logoColor=white"></div>
-
-
-### 💪🏼 Tools 
-
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=GitHub&logoColor=white"/>
+| 구분 | 기술 |
+|---|---|
+| **Robot Control** | <img src="https://img.shields.io/badge/ROS%202%20Humble-22314E?style=flat-square&logo=ROS&logoColor=white"/> <img src="https://img.shields.io/badge/SLAM-22314E?style=flat-square"/> <img src="https://img.shields.io/badge/Nav2-22314E?style=flat-square"/> <img src="https://img.shields.io/badge/Fairino%20SDK-0A5EB0?style=flat-square"/> <img src="https://img.shields.io/badge/Calibration-0A5EB0?style=flat-square"/> <img src="https://img.shields.io/badge/EKF-0A5EB0?style=flat-square"/> |
+| **Sim / Vision** | <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=OpenCV&logoColor=white"/> <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square"/> <img src="https://img.shields.io/badge/PyTorch%20CNN-EE4C2C?style=flat-square&logo=PyTorch&logoColor=white"/> <img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=ONNX&logoColor=white"/> <img src="https://img.shields.io/badge/Sentis-000000?style=flat-square&logo=Unity&logoColor=white"/> <img src="https://img.shields.io/badge/Unity%206-000000?style=flat-square&logo=Unity&logoColor=white"/> <img src="https://img.shields.io/badge/PhysX-76B900?style=flat-square&logo=NVIDIA&logoColor=white"/> |
+| **Embedded / HW** | <img src="https://img.shields.io/badge/FR5-555555?style=flat-square"/> <img src="https://img.shields.io/badge/UR3-555555?style=flat-square"/> <img src="https://img.shields.io/badge/RealSense%20D435-0071C5?style=flat-square&logo=Intel&logoColor=white"/> <img src="https://img.shields.io/badge/WeGo%20LIMO-555555?style=flat-square"/> <img src="https://img.shields.io/badge/TurtleBot3-555555?style=flat-square"/> <img src="https://img.shields.io/badge/Raspberry%20Pi%204-A22846?style=flat-square&logo=Raspberry%20Pi&logoColor=white"/> <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=Espressif&logoColor=white"/> |
+| **Languages / GUI** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=Python&logoColor=white"/> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/> <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=TypeScript&logoColor=white"/> <img src="https://img.shields.io/badge/Qt%206-41CD52?style=flat-square&logo=Qt&logoColor=white"/> |
+| **Comms / Data** | <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=MQTT&logoColor=white"/> <img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square"/> <img src="https://img.shields.io/badge/REST-555555?style=flat-square"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=FastAPI&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=PostgreSQL&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=Docker&logoColor=white"/> |
+| **형상관리 / 개발환경** | <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=GitHub&logoColor=white"/> <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=Claude&logoColor=white"/> <img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=Notion&logoColor=white"/> <img src="https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=Slack&logoColor=white"/> |
